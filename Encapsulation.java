@@ -1,7 +1,7 @@
 import java.util.Scanner;
 class EmployeeEncap{
     private int Account_balance;
-    private int upi_pin=998899;
+    private int upi_pin=9998899;
 
     public void setBalance(int balance){
         Scanner sc=new Scanner(System.in);
